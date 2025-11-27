@@ -1,0 +1,8 @@
+Ticket de compra realizada: 
+Memoria RAM 16GB - Cantidad: 1 - Subtotal: $40000,80
+Teclado Redragon - Cantidad: 1 - Subtotal: $23000,10
+Auriculares Sony - Cantidad: 2 - Subtotal: $70000,60
+Parlantes Genius - Cantidad: 1 - Subtotal: $25000,90
+
+....
+Total: $158002,40
